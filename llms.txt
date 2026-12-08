@@ -1,10 +1,10 @@
 # ontokit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Entity ontology with provenance for the argus intelligence platform. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [ontokit](https://docs.rs/ontokit): v?, 
+- [ontokit](https://docs.rs/ontokit): v0.1.0, Entity ontology with provenance for the argus intelligence platform
 
 ## Docs
 
